@@ -1,0 +1,15 @@
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/bin/Debug/net7.0/EnumStructNullable1
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/bin/Debug/net7.0/EnumStructNullable1.deps.json
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/bin/Debug/net7.0/EnumStructNullable1.runtimeconfig.json
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/bin/Debug/net7.0/EnumStructNullable1.dll
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/bin/Debug/net7.0/EnumStructNullable1.pdb
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/obj/Debug/net7.0/EnumStructNullable1.csproj.AssemblyReference.cache
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/obj/Debug/net7.0/EnumStructNullable1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/obj/Debug/net7.0/EnumStructNullable1.AssemblyInfoInputs.cache
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/obj/Debug/net7.0/EnumStructNullable1.AssemblyInfo.cs
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/obj/Debug/net7.0/EnumStructNullable1.csproj.CoreCompileInputs.cache
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/obj/Debug/net7.0/EnumStructNullable1.dll
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/obj/Debug/net7.0/refint/EnumStructNullable1.dll
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/obj/Debug/net7.0/EnumStructNullable1.pdb
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/obj/Debug/net7.0/EnumStructNullable1.genruntimeconfig.cache
+/Users/jalyahesenli/Projects/EnumStructNullable/EnumStructNullable1/obj/Debug/net7.0/ref/EnumStructNullable1.dll
